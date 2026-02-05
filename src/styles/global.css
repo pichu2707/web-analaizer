@@ -1,0 +1,29 @@
+:root {
+  --bg-color: #0f172a;
+  --bg-hell: #131b2e;
+  --bg-prefooter: #020617;
+  --yellow-color: #f49e00;
+  --orange-color: #e37400;
+}
+
+body {
+  background-color: var(--bg-color);
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+li {
+  color: white;
+}
+h1 {
+  font-size: 2rem;
+}
+
+.cta-clicks {
+  color: #f9ab00;
+}
